@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رحلة في عالم القوى المغناطيسية</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f3f7ff;color:#172554;line-height:1.8}
+header{background:linear-gradient(135deg,#123b78,#2563eb);color:white;padding:42px 18px;text-align:center}
+header h1{font-size:clamp(27px,5vw,43px);margin:0 0 8px}
+header p{margin:0;font-size:18px}
+nav{background:#fff;display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:12px;box-shadow:0 3px 12px #16345b18;position:sticky;top:0;z-index:5}
+nav a{color:#1d4ed8;text-decoration:none;font-weight:bold;padding:7px 14px;border-radius:20px}
+nav a:hover{background:#dbeafe}
+main{max-width:1000px;margin:28px auto;padding:0 16px}
+section{background:white;margin:22px 0;padding:25px;border-radius:20px;box-shadow:0 8px 24px #17365d12}
+h2{color:#1d4ed8;margin-top:0}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:center}
+.hero-card{background:#eaf2ff;border-radius:16px;padding:18px;text-align:center}
+button{border:0;border-radius:12px;padding:11px 20px;background:#2563eb;color:#fff;font-size:16px;cursor:pointer;font-family:inherit}
+button:hover{background:#1d4ed8}
+.magnet-wrap{background:#f8fbff;border-radius:18px;padding:14px}
+svg{max-width:100%;height:auto}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.fact{background:#eff6ff;padding:15px;border-radius:14px;border-right:5px solid #3b82f6}
+.question{border:1px solid #dbeafe;border-radius:14px;padding:16px;margin:15px 0}
+.question p{font-weight:bold;margin:0 0 10px}
+.option{display:block;margin:8px 0;padding:9px 12px;background:#f8fafc;border-radius:9px;cursor:pointer}
+.option:hover{background:#eaf2ff}
+.feedback{font-weight:bold;margin-top:9px;min-height:28px}
+.correct{color:#15803d}.wrong{color:#b91c1c}
+#result{font-size:20px;font-weight:bold;margin:18px 0;padding:14px;border-radius:12px;background:#eff6ff;display:none}
+footer{text-align:center;padding:25px;color:#64748b}
+@media(max-width:650px){.hero{grid-template-columns:1fr}section{padding:18px}}
+</style>
+</head>
+<body>
+<header>
+<h1>🧲 رحلة ممتعة في عالم القوى المغناطيسية</h1>
+<p>مادة العلوم – الصف الأول الإعدادي</p>
+<p>اكتشف المغناطيس، وتعرّف كيف يجذب الأشياء ويؤثر فيها!</p>
+</header>
+<nav>
+<a href="#home">الرئيسية</a><a href="#learn">هيا نتعلم</a><a href="#quiz">اختبر معلوماتك</a>
+</nav>
+<main>
+<section id="home" class="hero">
+<div>
+<h2>مرحبًا بك أيها العالم الصغير!</h2>
+<p>هل تساءلت يومًا كيف يلتصق المغناطيس بالثلاجة؟ السر هو <strong>القوة المغناطيسية</strong>، وهي قوة تؤثر عن بُعد ويمكنها جذب بعض المواد دون لمسها.</p>
+<p>استعد لجولة تعليمية قصيرة، ثم أجب عن خمسة أسئلة لتحصل على نتيجتك فورًا.</p>
+<a href="#learn"><button>ابدأ التعلم الآن</button></a>
+</div>
+<div class="hero-card">
+<div class="magnet-wrap">
+<svg viewBox="0 0 320 220" role="img" aria-label="رسم توضيحي لمغناطيس على شكل حدوة حصان وخطوط المجال">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#60a5fa"/></marker></defs>
+<path d="M80 45 V125 A80 80 0 0 0 240 125 V45" fill="none" stroke="#2563eb" stroke-width="34" stroke-linecap="butt"/>
+<path d="M80 45 V90" stroke="#dc2626" stroke-width="34"/><path d="M240 45 V90" stroke="#64748b" stroke-width="34"/>
+<rect x="57" y="25" width="46" height="35" rx="5" fill="#dc2626"/><rect x="217" y="25" width="46" height="35" rx="5" fill="#64748b"/>
+<text x="80" y="49" text-anchor="middle" font-size="19" fill="white" font-weight="bold">N</text>
+<text x="240" y="49" text-anchor="middle" font-size="19" fill="white" font-weight="bold">S</text>
+<path d="M105 25 Q160 -5 215 25 M105 8 Q160 -25 215 8" fill="none" stroke="#60a5fa" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="160" y="195" text-anchor="middle" font-size="14" fill="#1e3a8a">مغناطيس على شكل حدوة حصان</text>
+</svg>
+</div>
+<p><strong>تذكّر:</strong> للمغناطيس قطبان: شمالي (N) وجنوبي (S).</p>
+</div>
+</section>
+
+<section id="learn">
+<h2>هيا نتعلم: ما القوى المغناطيسية؟</h2>
+<p>القوى المغناطيسية هي قوى تجاذب أو تنافر تنشأ بين المغناطيسات، كما يستطيع المغناطيس جذب بعض المواد مثل الحديد والنيكل والكوبالت.</p>
+<div class="facts">
+<div class="fact"><strong>١- قطبا المغناطيس</strong><br>لكل مغناطيس قطبان: شمالي وجنوبي.</div>
+<div class="fact"><strong>٢- التجاذب</strong><br>الأقطاب المختلفة تتجاذب: شمالي مع جنوبي.</div>
+<div class="fact"><strong>٣- التنافر</strong><br>الأقطاب المتشابهة تتنافر: شمالي مع شمالي أو جنوبي مع جنوبي.</div>
+<div class="fact"><strong>٤- المواد المغناطيسية</strong><br>من أمثلتها الحديد والنيكل والكوبالت.</div>
+</div>
+<h3>أمثلة من حياتنا اليومية</h3>
+<ul>
+<li>المغناطيس المستخدم في تثبيت الأوراق على باب الثلاجة.</li>
+<li>البوصلة التي تساعد على تحديد الاتجاهات.</li>
+<li>بعض المحركات والأجهزة الكهربائية.</li>
+</ul>
+</section>
+
+<section id="quiz">
+<h2>اختبر معلوماتك 📝</h2>
+<p>اختر إجابة واحدة لكل سؤال، وستظهر لك نتيجة إجابتك مباشرة.</p>
+<form id="quizForm">
+<div class="question" data-answer="b">
+<p>١- ما عدد أقطاب المغناطيس؟</p>
+<label class="option"><input type="radio" name="q1" value="a"> قطب واحد</label>
+<label class="option"><input type="radio" name="q1" value="b"> قطبان</label>
+<label class="option"><input type="radio" name="q1" value="c"> ثلاثة أقطاب</label>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="question" data-answer="a">
+<p>٢- ماذا يحدث عند تقريب قطبين مختلفين؟</p>
+<label class="option"><input type="radio" name="q2" value="a"> يتجاذبان</label>
+<label class="option"><input type="radio" name="q2" value="b"> يتنافران</label>
+<label class="option"><input type="radio" name="q2" value="c"> لا يحدث أي تأثير</label>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="question" data-answer="c">
+<p>٣- أي المواد الآتية ينجذب إلى المغناطيس؟</p>
+<label class="option"><input type="radio" name="q3" value="a"> الخشب</label>
+<label class="option"><input type="radio" name="q3" value="b"> البلاستيك</label>
+<label class="option"><input type="radio" name="q3" value="c"> الحديد</label>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="question" data-answer="b">
+<p>٤- ماذا يحدث بين قطبين شماليين؟</p>
+<label class="option"><input type="radio" name="q4" value="a"> يتجاذبان</label>
+<label class="option"><input type="radio" name="q4" value="b"> يتنافران</label>
+<label class="option"><input type="radio" name="q4" value="c"> يختفي المجال المغناطيسي</label>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<div class="question" data-answer="a">
+<p>٥- أي الأدوات الآتية تعتمد على المغناطيس لتحديد الاتجاهات؟</p>
+<label class="option"><input type="radio" name="q5" value="a"> البوصلة</label>
+<label class="option"><input type="radio" name="q5" value="b"> المسطرة</label>
+<label class="option"><input type="radio" name="q5" value="c"> الترمومتر</label>
+<div class="feedback" aria-live="polite"></div>
+</div>
+<button type="button" id="checkBtn">اعرض نتيجتي</button>
+<button type="reset" style="background:#64748b">إعادة الاختبار</button>
+<div id="result" role="status" aria-live="polite"></div>
+</form>
+</section>
+</main>
+<footer>إعداد تعليمي مبسط – العلوم للصف الأول الإعدادي</footer>
+<script>
+const form = document.getElementById('quizForm');
+const questions = [...document.querySelectorAll('.question')];
+const result = document.getElementById('result');
+document.getElementById('checkBtn').addEventListener('click', () => {
+  let score = 0, answered = 0;
+  questions.forEach((q, index) => {
+    const selected = q.querySelector('input:checked');
+    const feedback = q.querySelector('.feedback');
+    feedback.className = 'feedback';
+    if (!selected) {
+      feedback.textContent = 'لم تتم الإجابة عن هذا السؤال بعد.';
+      feedback.classList.add('wrong');
+      return;
+    }
+    answered++;
+    if (selected.value === q.dataset.answer) {
+      score++;
+      feedback.textContent = '✓ إجابة صحيحة، أحسنت!';
+      feedback.classList.add('correct');
+    } else {
+      feedback.textContent = '✗ إجابة غير صحيحة. راجع الدرس وحاول مرة أخرى.';
+      feedback.classList.add('wrong');
+    }
+  });
+  result.style.display = 'block';
+  if (answered < questions.length) {
+    result.textContent = `أجبت عن ${answered} من 5 أسئلة. أكمل الأسئلة المتبقية لتحصل على نتيجتك النهائية.`;
+  } else {
+    result.textContent = `نتيجتك: ${score} من 5 (${score * 20}%). ` +
+      (score === 5 ? 'ممتاز! معلوماتك رائعة 🏆' :
+       score >= 3 ? 'أحسنت! راجع الإجابات وحاول تحسين نتيجتك.' :
+       'لا بأس! أعد قراءة الدرس ثم حاول مرة أخرى.');
+  }
+});
+form.addEventListener('reset', () => {
+  setTimeout(() => {
+    questions.forEach(q => { const f=q.querySelector('.feedback'); f.textContent=''; f.className='feedback'; });
+    result.style.display='none';
+    result.textContent='';
+  }, 0);
+});
+</script>
+</body>
+</html>
